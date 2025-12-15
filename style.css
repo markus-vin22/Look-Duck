@@ -1,0 +1,59 @@
+.corpo{
+    background-color: black;
+    color: whitesmoke;  
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+.explorar{
+    margin-top: 50px;
+    margin-left: 90px;
+    font-size: 35px;
+}
+.inicio {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 20px; 
+}
+.senna {
+    width: 700px;
+    height: auto;
+    flex-shrink: 0;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.sinopsesenna{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.filmes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.filmes img {
+    width: 360px;
+    height: 540px;
+    object-fit: cover;
+}
+.wacth {
+    padding: 20px 45px;
+    font-size: 20px;
+    background-color: #e50914; /* vermelho Netflix */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.wacth:hover {
+    background-color: #b00610;
+}

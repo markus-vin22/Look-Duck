@@ -1,0 +1,231 @@
+<!doctype html>
+<html>
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#titulo {
+    font-family: sans-serif;
+    color: #F8FFA8;
+    margin-left: 15%;
+}
+
+#subtitulo {
+    font-family: sans-serif;
+    color: #F3FFA6;
+    margin-left: 12%;
+}
+
+#subtitulo2 {
+    font-family: sans-serif;
+    color: #F3FFA6;
+    margin-left: 3%;
+}
+
+#subtitulo3 {
+    font-family: sans-serif;
+    color: #F3FFA6;
+    margin-left: 0%;
+}
+
+#check{
+    display: inline-block;
+}
+
+fieldset {
+    border: 0;
+}
+
+body{
+    background-color: #8F3CD8;
+    font-family: sans-serif;
+    font-size: 1em;
+    color: #F8FFA8;
+    margin-left: 36%;
+    margin-top: 2%;
+    justify-content: center;
+}
+
+input, select, textarea, button {
+    font-family: sans-serif;
+    font-size: 1em;
+    color: #8700FF;
+    border-radius: 5px;
+}
+
+.grupo:before, .grupo:after {
+    display: table;
+}
+
+.grupo:after {
+    clear: both;
+}
+.campo {
+    margin-bottom: 1em;
+}
+
+.campo label {
+    margin-bottom: 0.2em;
+    color: #F8FFA8;
+    display: block;
+}
+
+fieldset.grupo .campo {
+    float:  left;
+    margin-right: 1em;
+}
+
+.campo input[type="text"], .campo input[type="email"], .campo select, .campo textarea {
+    padding: 0.2em;
+    border: 1px solid #FDFFAB;
+    box-shadow: 2px 2px 2px #E2ABFF;
+    display: block;
+}
+
+.campo select option {
+    padding-right: 1em;
+}
+
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+    background: #E0E0F8;
+}
+
+.botao {
+    font-size: 1.2em;
+    background: #DF9CFF;
+    border: 0;
+    margin-bottom: 1em;
+    color: #ffffff;
+    padding: 0.2em 0.6em;
+    box-shadow: 2px 2px 2px #59429d;
+    text-shadow: 1px 1px 1px #FDFFAB;
+    position: absolute;
+    top: 180%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+}
+
+.botao:hover {
+    background: #FFDE59;
+    box-shadow: inset 2px 2px 2px #C0A126;
+    text-shadow: none;
+}
+
+.botao, select{
+    cursor: pointer;
+}
+
+</style>
+
+
+    <title>Relatar</title>
+    
+    </head>
+
+    <body>
+        <div>
+            <h1 id="titulo">Relatar</h1>
+            <p id="subtitulo">Completa as informações</p>
+            <p id="subtitulo2">Telefone para contato: +55 11 91234-5678</p>
+            <p id="subtitulo3">Email para contato: LookDuckStreaming@gmail.com</p>
+        </div>
+        
+          <br></br>
+          
+        <form>
+
+            <fieldset class="grupo">
+                <div class="campo">
+                    <label for="nome"><strong>Nome</strong></label>
+                    <input type="text" name="nome" id="nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="sobrenome"><strong>Nome da conta</strong></label>
+                    <input type="text" name="nomedaconta" id="nomedaconta" required>
+                </div>
+            </fieldset>
+            
+            <fieldset class="grupo">
+                <div class="campo">
+                    <label for="email"><strong>Email</strong></label>
+                    <input type="text" name="email" id="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone"><strong>Telefone</strong></label>
+                    <input type="text" name="telefone" id="telefone" required>
+                </div>
+            </fieldset>
+            
+            <br></br>
+            
+            <div class="campo">
+                <label for="Compartilhamento"><strong>Caso queira compartilhar algum elogio:</strong></label>
+                <textarea rows="6" style="width: 26em" id="Compartilhamento" name="Compartilhamento"></textarea>
+            </div>
+            
+            <br></br>
+            
+            <div class="campo">
+                <label><strong>Caso estiver tendo um problema, qual seria?</strong></label>
+                <label>
+                    <input type="radio" name="poramigos" value="poramigos">Bug na reprodução
+                </label>
+                <label>
+                    <input type="radio" name="porparentes" value="porparentes">Bug no site
+                </label>
+                <label>
+                    <input type="radio" name="outro" value="outro">Outro.
+                </label>
+            </div>
+            
+            <div class="campo">
+                <label for="Compartilhamento"><strong>Caso a opção selecionada acima seja "outro", relate abaixo:</strong></label>
+                <textarea rows="6" style="width: 26em" id="Compartilhamento" name="Compartilhamento"></textarea>
+            </div>
+            
+            <br></br>
+            
+            <div class="campo">
+                <label for="Compartilhamento"><strong>Caso queira compartilhar algum recomendação:</strong></label>
+                <textarea rows="6" style="width: 26em" id="Compartilhamento" name="Compartilhamento"></textarea>
+            </div>
+            
+            <br></br>
+            
+            <div class="campo">
+                <label for="classificacaoindicativa"><strong>Quanto você indicaria para algum conhecido o streaming</strong></label>
+                <label for="classificacaoindicativa"><strong> Look Duck?</strong></label>
+                <select id="classificacaoindicativa" required>
+                  <option selected disabled value="">Selecione</option>
+                  <option>Não indicaria</option>
+                  <option>Indicaria</option>
+                  <option>Indicaria e elogiaria</option>
+                </select>
+            </div>
+            
+            <div class="campo">
+                <label for="telefone"><strong>De 0 à 10 estrelas, qual nota você avalia nosso site?</strong></label>
+                <input type="text" name="nota" id="nota" required>
+            </div>
+            
+            <button class="botao" type="submit" onsubmit="">Concluir</button>
+            
+        </form>
+        
+        <br></br><br></br>
+        
+    </body>
+
+</html>
